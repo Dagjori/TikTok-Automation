@@ -6,6 +6,18 @@ Status: `neu` · `angenommen` · `abgelehnt` · `produziert`
 
 ---
 
+## 💶 Bestellung aus dem Ausland: Was kostet ein 20-Euro-Paket nach Zoll, Gebühr und Steuer wirklich?
+- **Score:** 71 (Nachfrage 4, Timing 3, Wettbewerb 3, Passung 4, Aufwand 4, Risiko 3) · **Status:** neu (Evergreen mit Weihnachtsbestell-Anlass)
+- **Warum:**
+  - Seit 01.07.2026 gilt für Direktimporte aus Drittstaaten unter 150 € ein Pauschalzoll von 3 € je Warenkategorie, seit 01.11.2026 kommt eine Bearbeitungsgebühr von 2 € je Position dazu, darauf Einfuhrumsatzsteuer; die Zollfreigrenze ist entfallen (F: [ifun.de](https://www.ifun.de/temu-shein-und-aliexpress-neue-eu-gebuehr-startet-am-1-november-293651/), [steuertipps.de](https://www.steuertipps.de/altersvorsorge-rente-finanzen/zollfreigrenze-fuer-online-bestellungen-faellt-weg-was-sich-ab-1-juli-2026-aendert), [gruenderfreunde.de](https://gruenderfreunde.de/temu-zoll/)).
+  - Quellen widersprechen sich bei Bemessungsgrundlage (je Position oder je Kategorie) und bei der Frage, wer zahlt (Plattform oder Käufer) (F: dieselben Quellen).
+  - Weihnachtsbestellungen und Black-Friday-Nachwehen liefern den Anlass.
+- **Eigene Umsetzung (Was bleibt, GELD):** Warenkorb mit drei Artikeln à 20 € aus dem Ausland, Euro-Zähler addiert Zoll, Gebühr, Steuer; Wendung: Drei kleine Pakete gegen ein großes Paket. Keine Plattform- oder Markennamen im Video, Annahmen offen als Chips, rein als Modellrechnung.
+- **Vor Produktion prüfen:** Bemessungsgrundlage und wer zahlt (Gesetz bzw. Zollverwaltung), Einfuhrumsatzsteuer-Satz, Stückzahl-Logik.
+- **Posten:** ab sofort bis 15.12.2026, spätestens 20.12.
+
+---
+
 ## 💶 Weihnachtsmarkt zu viert: Was kostet ein Abend wirklich, wenn Pfand und Kleinigkeiten dazukommen?
 - **Score:** 73 (Nachfrage 4, Timing 4, Wettbewerb 3, Passung 2, Aufwand 4, Risiko 5) · **Status:** neu (Neubewertung, vorher 67 beobachten; Passung knapp, nur mit Winkel)
 - **Warum:**
