@@ -6,6 +6,17 @@ Status: `neu` · `angenommen` · `abgelehnt` · `produziert`
 
 ---
 
+## 💶 Weihnachten 2026: Familie mit Kindern gegen Single, wer gibt am Ende wie viel Euro aus?
+- **Score:** 71 (Nachfrage 4, Timing 4, Wettbewerb 3, Passung 2, Aufwand 4, Risiko 4) · **Status:** neu (schwacher Vorschlag, überschneidet sich mit Weihnachtsgeld und Weihnachtsmarkt)
+- **Warum:**
+  - Aktuelle Umfragen zum Geschenkbudget: im Schnitt 264 € (EY) bzw. 262 € (HDE); Familien mit Kindern 348 € (+16 €), Alleinstehende 194 € (−14 €) (F: [onlinemarktplatz](https://onlinemarktplatz.de/296123/weihnachtsgeschenke-2026/), [infranken](https://www.infranken.de/ratgeber/karriere-geld/weihnachtsgeschenke-deutsche-umfrage-ausgaben-2026-hde-budget-verbraucher-sparen-tmr-1-art-6410996)). Selbsteinschätzungen vor Weihnachten, keine Kassenzahlen.
+  - Beim Einkauf fürs Festessen wollen nur 7 % weniger ausgeben, bei Geschenken 19 % (F: [presseportal](https://www.presseportal.de/pm/72216/6400438)); eine andere Studie nennt 611 € Gesamtbudget, mit anderer Methodik.
+- **Eigene Umsetzung (Duell, GELD):** Zwei Haushalte (Familie mit zwei Kindern gegen Single), Euro-Zähler über Geschenke, Essen, Kleinigkeiten, Wendung: Pro-Kopf-Rechnung dreht das Ergebnis. Annahmen offen als Chips, keine Marken oder Händler.
+- **Vor Produktion prüfen:** Werte nur als Umfrage-Annahmen kennzeichnen, Abgrenzung zu den Vorschlägen Weihnachtsgeld und Weihnachtsmarkt (kein doppeltes Thema im selben Zeitraum).
+- **Posten:** ab sofort bis 18.12.2026, spätestens 20.12.
+
+---
+
 ## 💶 Bestellung aus dem Ausland: Was kostet ein 20-Euro-Paket nach Zoll, Gebühr und Steuer wirklich?
 - **Score:** 71 (Nachfrage 4, Timing 3, Wettbewerb 3, Passung 4, Aufwand 4, Risiko 3) · **Status:** neu (Evergreen mit Weihnachtsbestell-Anlass)
 - **Warum:**
